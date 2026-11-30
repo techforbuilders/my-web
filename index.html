@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  body{
+   background: linear-gradient(135deg,#101827,#243b55);
+    color: white;
+    text-align: center;
+    margin: 10px;
+    padding: 10px;
+  }
+   a{
+    text-align: center;
+    background:#3d3d55;
+    border: 3px solid #2E325E;
+    border-radius: 5px;
+    text-align: center;
+  }
+  </style>
+</head>
+<body>
+  <form action="/project/science.html" method="get">
+  <label for="name">Enter Name : </label>
+  <input type="text"name="username"id="name" required>
+  <br><br>
+    <label for="age">Enter Age : </label>
+    <br>
+  <input type="number"name="age"id="age">
+  <br><br>
+  <label for="male">Male</label>
+  <input type="radio"name="gender"id="male"value="male">
+    <label for="female">Female</label>
+  <input type="radio"name="gender"id="female"value="female">
+    <label for="other">Other</label>
+  <input type="radio"name="gender"id="other"value="other">
+  <br><br>
+  <label for="address">Enter Address: </label>
+  <textarea name="address"id="address" rows="3"cols="25"></textarea>
+  <h3>Upload Your Photo</h3>
+  <input type="file"name="file"required>
+  <br><br>
+    <button type="reset">Clear</button>
+    <br><br>
+    <button type="submit">Submit</button>
+  <h3>For enquiry click</h3>
+  <a href="/project /enquiry.html">Enquiry</a>
+  </form>
+</body>
+</html>
